@@ -61,7 +61,7 @@ a{color:inherit}
 .js .pelle{animation:arrive 1.3s cubic-bezier(.2,.7,.2,1) both}
 @keyframes arrive{from{transform:translateX(420px);opacity:0}to{transform:none;opacity:1}}
 .js .banniere h1 i{animation:leve .8s cubic-bezier(.2,.8,.2,1) both}
-.js .banniere h1 span:nth-child(2) i{animation-delay:.09s}.js .banniere h1 span:nth-child(3) i{animation-delay:.18s}.js .banniere h1 span:nth-child(4) i{animation-delay:.27s}
+.js .banniere h1 span:nth-child(2) i{animation-delay:.09s}.js .banniere h1 span:nth-child(3) i{animation-delay:.18s}.js .banniere h1 span:nth-child(4) i{animation-delay:.27s}.js .banniere h1 span:nth-child(5) i{animation-delay:.36s}
 @keyframes leve{from{transform:translateY(110%)}to{transform:none}}
 
 .bloc{padding:clamp(64px,8vw,104px) 0}
